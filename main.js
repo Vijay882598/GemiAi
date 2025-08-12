@@ -7,7 +7,9 @@ require('dotenv').config();
 
 const app = express();
 app.use(bodyParser.json());
-app.use(cors());
+app.use(cors({
+  origin:"*"
+}));
 // const apiKey = process.env.API_KEY;
 // if (!apiKey) {
 //     console.error("Please set API_KEY in your .env file");
